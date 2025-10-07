@@ -1,3 +1,6 @@
+# ARCHIVE of FlightMap by GryllsAddons for TurtleWoW. The original repository was deleted.
+I am not the original Author and am not keeping it updated.
+
 # FlightMap
 Dhask's FlightMap v1.12-1 with support for [LevelRange-Turtle](https://github.com/Tenyar97/LevelRange-Turtle).
 
